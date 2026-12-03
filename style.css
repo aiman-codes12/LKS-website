@@ -1,0 +1,72 @@
+h1 {
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+nav a {
+  font-family: Georgia, serif;
+  color: blue;
+}
+figure img {
+  width: 100%;
+  max-width: 350px;
+  height: 200px;
+  object-fit: cover;
+}
+main h2 {
+  font-family: Georgia, serif;
+  font-size: 20px;
+}
+main p {
+  font-size: 14px;
+}
+
+#our-menu th {
+  font-family: Georgia, serif;
+  
+}
+#our-menu td {
+  font-family: monospace;
+  color: grey;
+}
+#our-menu td, th {
+  border:1px solid black;
+}
+footer a {
+  font-family: Georgia, serif;
+  color: blue;
+}
+footer p small {
+  font-family: Georgia, serif;
+  color: grey;
+}
+body hr {
+  color: grey;
+}
+#shop-timing td {
+  font-family: monospace;
+  border: 1px solid grey;
+}
+#shop-timing th {
+  font-family: Georgia, serif;
+  border: 1px solid grey;
+}
+#shop-timing a {
+  font-family: Georgia, serif;
+  color: blue;
+}
+
+form legend {
+  font-family: georgia, serif;
+}
+form label {
+  font-family: georgia,serif;
+}
+
+textarea {
+  width: 250px;
+  height: 150px;
+  
+}
+footer b {
+  font-family: georgia, serif;
+}
